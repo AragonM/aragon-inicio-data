@@ -1,8 +1,8 @@
 {
-  "version": "1.3.0",
-  "versionCode": 6,
-  "releaseDate": "2026-08-26",
-  "releaseNotes": "Tres diseños de pantalla de inicio: Panel, Jornada y Lista. Nuevo azul de marca y placa ajustada al icono. La administración ahora puede actualizar el teléfono sin reinstalar.",
-  "apkUrl": "https://github.com/AragonM/aragon-inicio-data/releases/download/v1.3.0/aragon-inicio-1.3.0.apk",
-  "sha256": "e5609ee89cbcbd57fb4202778dc6aefa3702652cf33f7a4ff10382f0351d6eec"
+  "version": "1.3.1",
+  "versionCode": 7,
+  "releaseDate": "2026-08-28",
+  "releaseNotes": "Al reiniciar, algunos ZTE preguntaban qué pantalla de inicio usar y desde ahí se podía entrar al escritorio del teléfono. Áragon Inicio ahora existe desde el arranque: la elección «Siempre» se conserva y, con el teléfono bloqueado, la pantalla pide desbloquear para ver las herramientas.",
+  "apkUrl": "https://github.com/AragonM/aragon-inicio-data/releases/download/v1.3.1/aragon-inicio-1.3.1.apk",
+  "sha256": "733d9759c18dae93c0d0bad5f16c40ac647165ce0908011ce8903c09b98e9d0c"
 }
