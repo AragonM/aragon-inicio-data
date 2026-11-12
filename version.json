@@ -1,8 +1,8 @@
 {
-  "version": "1.3.2",
-  "versionCode": 8,
+  "version": "1.3.3",
+  "versionCode": 9,
   "releaseDate": "2026-11-12",
-  "releaseNotes": "Añade Diagnóstico de inicio en el menú administrativo para investigar los teléfonos que pierden la elección del escritorio al reiniciar, sin cable USB. Permite copiar un informe con el estado antes y después del arranque. Conserva tu clave, aplicaciones y diseño. Esta versión añade diagnóstico; todavía no corrige el fallo de reinicio del Blade A5 2020.",
-  "apkUrl": "https://github.com/AragonM/aragon-inicio-data/releases/download/v1.3.2/aragon-inicio-1.3.2.apk",
-  "sha256": "6f5813c1bf56580130a741d7cb7644aca2d5acabf1008c4e8dd4ab82d2e8a3da"
+  "releaseNotes": "Ajuste de compatibilidad para probar la conservación de Siempre tras reiniciar en Android 9: Áragon espera al primer desbloqueo, como el Launcher3 del Blade A5 2020. Conserva clave, aplicaciones, diseño y diagnóstico. Tras actualizar, elige Siempre una vez y reinicia dos veces. Si reaparece el selector, copia el diagnóstico antes de volver a activar. Su eficacia requiere confirmación en el teléfono afectado.",
+  "apkUrl": "https://github.com/AragonM/aragon-inicio-data/releases/download/v1.3.3/aragon-inicio-1.3.3.apk",
+  "sha256": "0969252c787d06b2f29b3fa2215b6f089cf86af1b90deedfba1d28d99cfc7cd6"
 }
