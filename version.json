@@ -1,8 +1,8 @@
 {
-  "version": "1.3.1",
-  "versionCode": 7,
-  "releaseDate": "2026-08-28",
-  "releaseNotes": "Al reiniciar, algunos ZTE preguntaban qué pantalla de inicio usar y desde ahí se podía entrar al escritorio del teléfono. Áragon Inicio ahora existe desde el arranque: la elección «Siempre» se conserva y, con el teléfono bloqueado, la pantalla pide desbloquear para ver las herramientas.",
-  "apkUrl": "https://github.com/AragonM/aragon-inicio-data/releases/download/v1.3.1/aragon-inicio-1.3.1.apk",
-  "sha256": "733d9759c18dae93c0d0bad5f16c40ac647165ce0908011ce8903c09b98e9d0c"
+  "version": "1.3.2",
+  "versionCode": 8,
+  "releaseDate": "2026-11-12",
+  "releaseNotes": "Añade Diagnóstico de inicio en el menú administrativo para investigar los teléfonos que pierden la elección del escritorio al reiniciar, sin cable USB. Permite copiar un informe con el estado antes y después del arranque. Conserva tu clave, aplicaciones y diseño. Esta versión añade diagnóstico; todavía no corrige el fallo de reinicio del Blade A5 2020.",
+  "apkUrl": "https://github.com/AragonM/aragon-inicio-data/releases/download/v1.3.2/aragon-inicio-1.3.2.apk",
+  "sha256": "6f5813c1bf56580130a741d7cb7644aca2d5acabf1008c4e8dd4ab82d2e8a3da"
 }
